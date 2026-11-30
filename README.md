@@ -24,6 +24,22 @@
 
 :star: Star me on GitHub — it helps!
 
+## Status (as of 30 Nov 2026)
+
+- **Default branch:** `main`. **Last commit on it:** 4 Aug 2026.
+- **Open PRs:** 0.
+- **Summary:** Karan Bhatt's older static portfolio on GitHub Pages.
+
+### Features built
+- Static `index.html` with vendored CSS/JS in `assets/` and project pages in `projects/`
+- Rebuilt on 4 Aug 2026 to remove personal data and fix links
+
+### Left to build / known gaps
+- Overlaps with the newer Karan-Bhatt-Portfolio site; decide whether to keep, redirect or archive
+- TODO/FIXME markers are in vendored assets, not site code
+
+> This status section was added on 30 Nov 2026 from a review of the code, docs and open PRs. The rest of this README is the existing documentation, kept as it was.
+
 ## Features 📋
 ⚡️ Fully Responsive\
 ⚡️ Valid HTML5 & CSS3\
@@ -75,3 +91,27 @@
 [![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
 
 - **[MIT license](http://opensource.org/licenses/mit-license.php)**
+
+## Tech stack
+
+HTML, CSS, JavaScript, GitHub Pages.
+
+## Project structure
+
+- `CLAUDE.md`
+- `LICENSE`
+- `PROJECT_README_TEMPLATE.md`
+- `README.md`
+- `assets/`
+- `favicon.png`
+- `index.html`
+- `projects/`
+- `website_images/`
+
+## Open PRs
+
+None open as of 30 Nov 2026.
+
+## Ownership
+
+Maintained by Karan Bhatt / Ideentrix.
