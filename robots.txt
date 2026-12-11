@@ -1,0 +1,30 @@
+# robots.txt for https://krnbhtt.github.io (legacy mirror; every page carries rel=canonical + redirect to karan.karaninfosys.com)
+# Pack A v1 robots.txt (Chloe Bennett, 11 Dec 2026 IST). Draft: Dev applies in a human-triggered release only.
+# Crawling stays open so Google can see the canonical and redirect. No sitemap here: the canonical host owns it.
+
+User-agent: *
+Allow: /
+
+# AI search and assistant crawlers: explicitly welcome. A named group replaces the * group,
+# so the private-path rules are repeated here.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: Amazonbot
+User-agent: DuckAssistBot
+User-agent: Meta-ExternalAgent
+User-agent: CCBot
+User-agent: cohere-ai
+Allow: /
+
